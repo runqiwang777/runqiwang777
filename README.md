@@ -12,7 +12,7 @@
 
 ### 👋 Profile
 
-Hi, I am **Runqi Wang (Allen) 王润祺**, an undergraduate at **S**hanghai **J**iao **T**ong **U**niversity double-majoring in Mathematics & Applied Mathematics and in Artificial Intelligence. My research interests center on quantitative finance, especially machine learning for qf. Feel free to connect!
+Hi, I am **Runqi Wang (Allen) 王润祺**, an undergraduate at **S**hanghai **J**iao **T**ong **U**niversity double-majoring in Mathematics & Applied Mathematics and in Artificial Intelligence. My research interests center on Quantitative Finance, especially machine learning for QF. Feel free to connect!
 
 ### 💻 Skills
 
