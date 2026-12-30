@@ -6,6 +6,7 @@
   <a href="https://scholar.google.com/citations?user=yVI9KikAAAAJ"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&amp;logo=googlescholar&amp;logoColor=white"></a>
   <a href="https://www.kaggle.com/runqiallenwang"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&amp;logo=kaggle&amp;logoColor=white"></a>
   <a href="https://orcid.org/0009-0009-0029-4575"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&amp;logo=orcid&amp;logoColor=white"></a>
+  <a href="https://space.bilibili.com/2045459713"><img alt="Bilibili" src="https://img.shields.io/badge/Bilibili-FB7299?style=flat-square&amp;logo=bilibili&amp;logoColor=white"></a>
   <a href="https://www.instagram.com/runqiwang777/" target="_blank" rel="noopener noreferrer"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white"></a>
   <a href="https://www.xiaohongshu.com/user/profile/64ac022b000000001001ebb3"><img alt="Xiaohongshu" src="https://img.shields.io/badge/Xiaohongshu-FF2442?style=flat-square&amp;logo=xiaohongshu&amp;logoColor=white"></a>
 </p>
